@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Status Reporter"
+  short_description: "Summarize projects and assess escalation risk"
+  default_prompt: "Use $project-status-escalation-report to summarize a project in Japanese and English and assess escalation severity."
